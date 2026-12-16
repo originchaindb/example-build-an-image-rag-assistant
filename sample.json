@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Arc",
+    "finish": "Brass",
+    "caption": "Brass lamp on shelf seven"
+  },
+  {
+    "id": "Beam",
+    "finish": "Silver",
+    "caption": "Silver lamp on shelf two"
+  },
+  {
+    "id": "Stem",
+    "finish": "Copper",
+    "caption": "Copper lamp on shelf four"
+  }
+]
