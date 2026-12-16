@@ -4,7 +4,7 @@
 
 **Which shelf holds the lamp in this picture?** Image retrieval augmented generation lets an assistant answer using a record linked to a picture. Looking at a lamp alone cannot tell you the shelf in a warehouse.
 
-The project turns a sample photo into numbers with Clip. Origin Chain finds a matching image. Its code retrieves a caption that a small local language model can read.
+CLIP turns a drawing of a lamp into a list of numbers. OriginChainDB compares that list with the pictures in the catalogue. The closest match gives a small language model a caption to read before it answers.
 
 ## Get the project
 
