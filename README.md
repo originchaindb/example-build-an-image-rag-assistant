@@ -1,6 +1,6 @@
 # Build an image RAG assistant
 
-**Auction catalogues** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3507) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#build-an-image-rag-assistant)
+**Auction catalogues** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3507)
 
 **Which shelf holds the lamp in this picture?** Image retrieval augmented generation lets an assistant answer using a record linked to a picture. Looking at a lamp alone cannot tell you the shelf in a warehouse.
 
